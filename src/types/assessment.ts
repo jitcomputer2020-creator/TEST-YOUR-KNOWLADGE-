@@ -36,6 +36,7 @@ export interface GameCardItem {
 export type WebAppIconKey =
   | 'video-editor'
   | 'cartoon-studio'
+  | 'marketing-studio'
   | 'code-studio'
   | 'design-canvas'
   | 'cloud-docs'

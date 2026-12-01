@@ -279,11 +279,24 @@ export const DEFAULT_WEB_APPS: WebAppCardItem[] = [
     ctaLabel: 'Launch Studio',
     isPermanent: true,
   },
+  {
+    id: 'webapp-3',
+    name: 'Digital Marketing App',
+    description:
+      'AI-powered marketing studio for instant ad copy, social banners, short reels, and automated WhatsApp & social campaigns.',
+    category: 'Marketing Automation',
+    url: 'https://marketing-app-ten-zeta.vercel.app/',
+    iconKey: 'marketing-studio',
+    badgeTag: 'AI STUDIO',
+    ctaLabel: 'Launch App',
+    isPermanent: true,
+  },
 ];
 
 export const WEB_APP_ICON_OPTIONS: { value: WebAppIconKey; label: string }[] = [
   { value: 'video-editor', label: 'Video Editor Studio (Filmstrip + Play)' },
   { value: 'cartoon-studio', label: '3D Cartoon Studio (3D Cube + Clapperboard)' },
+  { value: 'marketing-studio', label: 'Digital Marketing App (Megaphone + Growth Chart)' },
   { value: 'code-studio', label: 'Code & Web IDE' },
   { value: 'design-canvas', label: 'Graphic Design Studio' },
   { value: 'cloud-docs', label: 'Cloud Office & Documents' },

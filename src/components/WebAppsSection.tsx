@@ -61,6 +61,60 @@ export const WebAppsSection: React.FC<WebAppsSectionProps> = ({ webApps }) => {
                 WEB_APP_ICON_THEMES[app.iconKey] ?? WEB_APP_ICON_THEMES['app-grid'];
               const paddedNum = String(index + 1).padStart(2, '0');
               const isCartoonStudio = app.iconKey === 'cartoon-studio';
+              const isMarketingStudio = app.iconKey === 'marketing-studio';
+
+              if (isMarketingStudio) {
+                return (
+                  <a
+                    key={app.id}
+                    href={app.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Open ${app.name} in a new tab`}
+                    className="group relative h-full flex flex-col justify-between p-6 bg-slate-900/90 backdrop-blur-md border border-amber-500/30 hover:border-amber-400/80 rounded-2xl shadow-lg hover:shadow-amber-500/20 transition-all duration-300 hover:-translate-y-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-400"
+                  >
+                    <div>
+                      <div className="flex items-start justify-between gap-4 mb-5">
+                        <WebAppIcon
+                          iconKey={app.iconKey}
+                          customImageUrl={app.customImageUrl}
+                          name={app.name}
+                        />
+                        <div className="flex items-center gap-2 shrink-0">
+                          {app.badgeTag && (
+                            <span className="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-bold tracking-wider bg-gradient-to-r from-amber-400 via-orange-500 to-rose-500 text-slate-950 shadow-[0_0_16px_rgba(245,158,11,0.45)]">
+                              {app.badgeTag}
+                            </span>
+                          )}
+                          <span className="font-mono text-xs font-semibold tabular-nums text-amber-300/70">
+                            #{paddedNum}
+                          </span>
+                        </div>
+                      </div>
+
+                      <div className="text-xs font-semibold tracking-wide mb-1.5 text-amber-300">
+                        {app.category || 'Marketing Automation'} <span aria-hidden="true">·</span>{' '}
+                        Browser Studio
+                      </div>
+
+                      <h3 className="font-display font-bold text-xl text-white tracking-tight leading-snug group-hover:text-amber-200 transition-colors">
+                        {app.name}
+                      </h3>
+
+                      <p className="mt-2.5 text-sm text-slate-300 leading-relaxed">
+                        {app.description}
+                      </p>
+                    </div>
+
+                    <div className="mt-6 pt-4 border-t border-white/10">
+                      <span className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-gradient-to-r from-amber-500 via-orange-500 to-rose-600 group-hover:from-amber-400 group-hover:via-orange-400 group-hover:to-rose-500 text-slate-950 font-display font-bold text-sm shadow-md shadow-amber-500/20 transition-all whitespace-nowrap">
+                        <span>{app.ctaLabel || 'Launch App'}</span>
+                        <ArrowUpRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+                      </span>
+                    </div>
+                  </a>
+                );
+              }
 
               return (
                 <article

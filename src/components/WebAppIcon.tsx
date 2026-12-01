@@ -28,6 +28,10 @@ export const WEB_APP_ICON_THEMES: Record<
     badgeGradient: 'from-violet-600 via-blue-600 to-indigo-700 shadow-violet-600/35',
     categoryText: 'text-violet-700',
   },
+  'marketing-studio': {
+    badgeGradient: 'from-amber-500 via-orange-500 to-rose-600 shadow-[0_0_22px_rgba(245,158,11,0.45)]',
+    categoryText: 'text-amber-300',
+  },
   'code-studio': {
     badgeGradient: 'from-slate-800 via-blue-800 to-blue-600 shadow-blue-900/25',
     categoryText: 'text-blue-700',
@@ -202,6 +206,68 @@ function renderVectorAppLogo(iconKey: WebAppIconKey) {
           fill="#FDE047"
         />
         <circle cx="29.5" cy="14" r="1.1" fill="#FEF08A" />
+      </svg>
+    );
+  }
+
+  if (iconKey === 'marketing-studio') {
+    return (
+      <svg viewBox="0 0 36 36" className="w-9 h-9" fill="none" aria-hidden="true">
+        {/* Rising Growth Chart Bars & Trend Arrow */}
+        <rect x="6" y="25" width="3.5" height="6" rx="1" fill="rgba(255,255,255,0.45)" />
+        <rect x="11.5" y="22" width="3.5" height="9" rx="1" fill="rgba(255,255,255,0.65)" />
+        <rect x="17" y="18.5" width="3.5" height="12.5" rx="1" fill="rgba(254,240,138,0.9)" />
+        <path
+          d="M6.5 22.5L13 18.5L18.5 14.5L27.5 8.5"
+          stroke="#FEF08A"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M23.5 8.2H27.8V12.5"
+          stroke="#FEF08A"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+
+        {/* Modern Megaphone Emblem */}
+        <path
+          d="M11 13.5L23.5 8.8V21.2L11 16.5V13.5Z"
+          fill="white"
+          stroke="rgba(15,23,42,0.22)"
+          strokeWidth="0.9"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M8.5 13.5H11V16.5H8.5C7.67 16.5 7 15.83 7 15C7 14.17 7.67 13.5 8.5 13.5Z"
+          fill="#FDE047"
+        />
+        <path
+          d="M12.5 17.2L14 21.8C14.2 22.4 13.7 23 13.1 23H11.8C11.3 23 10.9 22.7 10.7 22.2L9.5 16.8"
+          fill="rgba(255,255,255,0.92)"
+        />
+        {/* Sound / Broadcast Waves */}
+        <path
+          d="M26.2 12.2C27.5 13.3 27.5 16.7 26.2 17.8"
+          stroke="white"
+          strokeWidth="1.7"
+          strokeLinecap="round"
+        />
+        <path
+          d="M28.8 10.4C30.8 12.6 30.8 17.4 28.8 19.6"
+          stroke="rgba(255,255,255,0.75)"
+          strokeWidth="1.6"
+          strokeLinecap="round"
+        />
+
+        {/* AI Sparkle Star */}
+        <path
+          d="M30 23.2L30.8 25.5L33.1 26.3L30.8 27.1L30 29.4L29.2 27.1L26.9 26.3L29.2 25.5L30 23.2Z"
+          fill="#FEF08A"
+        />
+        <circle cx="7.5" cy="8.5" r="1.1" fill="#FEF08A" />
       </svg>
     );
   }
