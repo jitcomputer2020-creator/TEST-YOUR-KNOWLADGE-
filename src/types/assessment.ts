@@ -37,6 +37,7 @@ export type WebAppIconKey =
   | 'video-editor'
   | 'cartoon-studio'
   | 'marketing-studio'
+  | 'bg-remover'
   | 'code-studio'
   | 'design-canvas'
   | 'cloud-docs'

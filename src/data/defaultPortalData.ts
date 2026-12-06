@@ -291,12 +291,25 @@ export const DEFAULT_WEB_APPS: WebAppCardItem[] = [
     ctaLabel: 'Launch App',
     isPermanent: true,
   },
+  {
+    id: 'webapp-4',
+    name: 'BACKGROUND REMOVER',
+    description:
+      'Instantly remove backgrounds from photos and animated GIFs in seconds with custom colors, studio backdrops, and manual magic brush editing.',
+    category: 'AI Photo & GIF Cutout',
+    url: 'https://background-remove-nine.vercel.app/',
+    iconKey: 'bg-remover',
+    badgeTag: 'AI CUTOUT',
+    ctaLabel: 'Open Studio',
+    isPermanent: true,
+  },
 ];
 
 export const WEB_APP_ICON_OPTIONS: { value: WebAppIconKey; label: string }[] = [
   { value: 'video-editor', label: 'Video Editor Studio (Filmstrip + Play)' },
   { value: 'cartoon-studio', label: '3D Cartoon Studio (3D Cube + Clapperboard)' },
   { value: 'marketing-studio', label: 'Digital Marketing App (Megaphone + Growth Chart)' },
+  { value: 'bg-remover', label: 'Background Remover (Cutout + Checkerboard)' },
   { value: 'code-studio', label: 'Code & Web IDE' },
   { value: 'design-canvas', label: 'Graphic Design Studio' },
   { value: 'cloud-docs', label: 'Cloud Office & Documents' },

@@ -40,9 +40,11 @@ function loadPortalState(): PortalState {
     const permanentDefaults = DEFAULT_WEB_APPS.filter((item) => item.isPermanent);
     const mergedWebApps = [...savedWebApps];
 
+    const normalizeUrl = (value: string) => value.trim().replace(/\/+$/, '').toLowerCase();
+
     for (const permApp of permanentDefaults) {
       const existsIndex = mergedWebApps.findIndex(
-        (w) => w.id === permApp.id || w.url === permApp.url
+        (w) => w.id === permApp.id || normalizeUrl(w.url) === normalizeUrl(permApp.url)
       );
       if (existsIndex === -1) {
         mergedWebApps.push(permApp);

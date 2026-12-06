@@ -32,6 +32,10 @@ export const WEB_APP_ICON_THEMES: Record<
     badgeGradient: 'from-amber-500 via-orange-500 to-rose-600 shadow-[0_0_22px_rgba(245,158,11,0.45)]',
     categoryText: 'text-amber-300',
   },
+  'bg-remover': {
+    badgeGradient: 'from-[#10B981] to-[#0D9488] shadow-emerald-600/35',
+    categoryText: 'text-emerald-700',
+  },
   'code-studio': {
     badgeGradient: 'from-slate-800 via-blue-800 to-blue-600 shadow-blue-900/25',
     categoryText: 'text-blue-700',
@@ -268,6 +272,71 @@ function renderVectorAppLogo(iconKey: WebAppIconKey) {
           fill="#FEF08A"
         />
         <circle cx="7.5" cy="8.5" r="1.1" fill="#FEF08A" />
+      </svg>
+    );
+  }
+
+  if (iconKey === 'bg-remover') {
+    return (
+      <svg viewBox="0 0 36 36" className="w-9 h-9" fill="none" aria-hidden="true">
+        <defs>
+          <clipPath id="bgRemFrameClip">
+            <rect x="4.5" y="6.5" width="27" height="23" rx="4" />
+          </clipPath>
+        </defs>
+
+        {/* Rounded Studio Canvas Frame */}
+        <g clipPath="url(#bgRemFrameClip)">
+          {/* Left solid backdrop half */}
+          <rect x="4.5" y="6.5" width="13.5" height="23" fill="rgba(255,255,255,0.16)" />
+          {/* Right transparent checkerboard split */}
+          <rect x="18" y="6.5" width="13.5" height="23" fill="rgba(255,255,255,0.08)" />
+          <path
+            d="M18 6.5H22.5V11H18V6.5ZM27 6.5H31.5V11H27V6.5ZM22.5 11H27V15.5H22.5V11ZM18 15.5H22.5V20H18V15.5ZM27 15.5H31.5V20H27V15.5ZM22.5 20H27V24.5H22.5V20ZM18 24.5H22.5V29.5H18V24.5ZM27 24.5H31.5V29.5H27V24.5Z"
+            fill="rgba(255,255,255,0.34)"
+          />
+          {/* Crisp vertical split line */}
+          <path d="M18 6.5V29.5" stroke="rgba(255,255,255,0.75)" strokeWidth="1.2" strokeDasharray="2.2 1.8" />
+        </g>
+
+        {/* Outer studio frame outline */}
+        <rect
+          x="4.5"
+          y="6.5"
+          width="27"
+          height="23"
+          rx="4"
+          stroke="rgba(255,255,255,0.9)"
+          strokeWidth="1.5"
+        />
+
+        {/* Crisp Portrait / Subject Cutout Silhouette */}
+        <circle
+          cx="18"
+          cy="14.6"
+          r="3.6"
+          fill="white"
+          stroke="rgba(13,148,136,0.35)"
+          strokeWidth="0.9"
+        />
+        <path
+          d="M11.6 26.8C11.6 22.8 14.5 20.1 18 20.1C21.5 20.1 24.4 22.8 24.4 26.8V28.5H11.6V26.8Z"
+          fill="white"
+          stroke="rgba(13,148,136,0.35)"
+          strokeWidth="0.9"
+          strokeLinejoin="round"
+        />
+
+        {/* Magic Cutout Sparkle Stars */}
+        <path
+          d="M28.5 4L29.3 6.2L31.5 7L29.3 7.8L28.5 10L27.7 7.8L25.5 7L27.7 6.2L28.5 4Z"
+          fill="#FEF08A"
+        />
+        <path
+          d="M7.5 10L8 11.4L9.4 11.9L8 12.4L7.5 13.8L7 12.4L5.6 11.9L7 11.4L7.5 10Z"
+          fill="#CCFBF1"
+        />
+        <circle cx="27.2" cy="24.5" r="1.2" fill="#FEF08A" />
       </svg>
     );
   }
