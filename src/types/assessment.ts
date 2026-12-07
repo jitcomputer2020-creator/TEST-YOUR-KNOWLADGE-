@@ -38,6 +38,7 @@ export type WebAppIconKey =
   | 'cartoon-studio'
   | 'marketing-studio'
   | 'bg-remover'
+  | 'cyber-cafe'
   | 'code-studio'
   | 'design-canvas'
   | 'cloud-docs'

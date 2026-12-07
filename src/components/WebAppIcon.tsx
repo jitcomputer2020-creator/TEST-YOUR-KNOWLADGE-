@@ -36,6 +36,11 @@ export const WEB_APP_ICON_THEMES: Record<
     badgeGradient: 'from-[#10B981] to-[#0D9488] shadow-emerald-600/35',
     categoryText: 'text-emerald-700',
   },
+  'cyber-cafe': {
+    badgeGradient:
+      'from-cyan-500 via-blue-600 to-emerald-500 shadow-[0_0_20px_rgba(6,182,212,0.4)]',
+    categoryText: 'text-cyan-700',
+  },
   'code-studio': {
     badgeGradient: 'from-slate-800 via-blue-800 to-blue-600 shadow-blue-900/25',
     categoryText: 'text-blue-700',
@@ -337,6 +342,70 @@ function renderVectorAppLogo(iconKey: WebAppIconKey) {
           fill="#CCFBF1"
         />
         <circle cx="27.2" cy="24.5" r="1.2" fill="#FEF08A" />
+      </svg>
+    );
+  }
+
+  if (iconKey === 'cyber-cafe') {
+    return (
+      <svg viewBox="0 0 36 36" className="w-9 h-9" fill="none" aria-hidden="true">
+        {/* Sleek Computer Monitor Frame */}
+        <rect
+          x="4.5"
+          y="6.5"
+          width="27"
+          height="18.5"
+          rx="3.2"
+          fill="rgba(255,255,255,0.16)"
+          stroke="white"
+          strokeWidth="1.7"
+        />
+        {/* Monitor Stand */}
+        <path d="M18 25V29.5" stroke="white" strokeWidth="1.8" strokeLinecap="round" />
+        <path d="M12.5 29.8H23.5" stroke="#A7F3D0" strokeWidth="2" strokeLinecap="round" />
+
+        {/* Glowing Globe Inside Screen */}
+        <circle
+          cx="18"
+          cy="15.7"
+          r="5.8"
+          fill="rgba(255,255,255,0.14)"
+          stroke="#ECFEFF"
+          strokeWidth="1.4"
+        />
+        <ellipse
+          cx="18"
+          cy="15.7"
+          rx="2.6"
+          ry="5.8"
+          stroke="#A7F3D0"
+          strokeWidth="1.15"
+        />
+        <path d="M12.3 15.7H23.7" stroke="#A7F3D0" strokeWidth="1.15" />
+
+        {/* Digital Document / PDF Corner Badge */}
+        <rect
+          x="24.5"
+          y="17.5"
+          width="7.5"
+          height="9"
+          rx="1.6"
+          fill="#0F172A"
+          stroke="#67E8F9"
+          strokeWidth="1.2"
+        />
+        <path
+          d="M26.5 20.5H30M26.5 22.8H29.2"
+          stroke="#6EE7B7"
+          strokeWidth="1.2"
+          strokeLinecap="round"
+        />
+
+        {/* Digital Signal Sparkle */}
+        <path
+          d="M29.8 3.6L30.5 5.4L32.3 6.1L30.5 6.8L29.8 8.6L29.1 6.8L27.3 6.1L29.1 5.4L29.8 3.6Z"
+          fill="#A7F3D0"
+        />
       </svg>
     );
   }

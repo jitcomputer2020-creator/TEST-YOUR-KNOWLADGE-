@@ -303,6 +303,18 @@ export const DEFAULT_WEB_APPS: WebAppCardItem[] = [
     ctaLabel: 'Open Studio',
     isPermanent: true,
   },
+  {
+    id: 'webapp-5',
+    name: 'JIT CYBER CAFE',
+    description:
+      'Govt Portals, Online Form Fill-Up, College Finder & Photo/PDF Tools',
+    category: 'Online Portal',
+    url: 'https://cyber-cafe-smoky.vercel.app/',
+    iconKey: 'cyber-cafe',
+    badgeTag: 'DIGITAL SERVICES',
+    ctaLabel: 'Open Portal',
+    isPermanent: true,
+  },
 ];
 
 export const WEB_APP_ICON_OPTIONS: { value: WebAppIconKey; label: string }[] = [
@@ -310,6 +322,7 @@ export const WEB_APP_ICON_OPTIONS: { value: WebAppIconKey; label: string }[] = [
   { value: 'cartoon-studio', label: '3D Cartoon Studio (3D Cube + Clapperboard)' },
   { value: 'marketing-studio', label: 'Digital Marketing App (Megaphone + Growth Chart)' },
   { value: 'bg-remover', label: 'Background Remover (Cutout + Checkerboard)' },
+  { value: 'cyber-cafe', label: 'JIT Cyber Cafe (Computer + Globe Digital Services)' },
   { value: 'code-studio', label: 'Code & Web IDE' },
   { value: 'design-canvas', label: 'Graphic Design Studio' },
   { value: 'cloud-docs', label: 'Cloud Office & Documents' },
